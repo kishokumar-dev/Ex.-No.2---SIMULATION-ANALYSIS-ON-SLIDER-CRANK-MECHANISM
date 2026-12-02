@@ -1,4 +1,4 @@
-# Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
+# Ex. No. 2 - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
 
 ## DATE: 02-12-2026
 
@@ -8,13 +8,11 @@
 
 
 ## REQUIREMENTS:
-###   ●	Mech Analyzer software.
+###   ●	Virtual Labs software.
 ###   ●	Processor: Minimum 1.5 GHz
 ###   ●	RAM: Minimum 512 MB
 ###   ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
 ###   ●	Dependencies: Microsoft .Net 2.0 framework
-###   ●	Mini Drafter.
-###   ●	Geometry instruments.
 
 ## PROCEDURE:
 1.Open the Virtual Labs website and select the Grashof Four Bar Mechanism experiment. 
